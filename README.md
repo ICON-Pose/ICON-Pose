@@ -1,6 +1,8 @@
 # ICON-Pose: Egocentric Construction Worker Pose Estimation
 The first open dataset with 1,387 egocentric images and corresponding 2D construction worker poses across 63 action types.
 
+**Paper:** [ICON-pose: an egocentric worker action recognition dataset for human–robot collaboration](https://www.emerald.com/aisbe/article-pdf/1/1/1/11827593/aisbe-11-2025-0007en.pdf)
+
 # The dataset can be downloaded here:
 [Download here](https://github.com/ICON-Pose/ICON-Pose/releases)
 
@@ -40,3 +42,31 @@ Action by granularity:
 Statistics of each action categories:
 
 <table> <tr> <td align="center"> <img src="assets/connect.png" width="250"><br> <em>Connect</em> </td> <td align="center"> <img src="assets/cover.png" width="250"><br> <em>Cover</em> </td> <td align="center"> <img src="assets/cut.png" width="250"><br> <em>Cut</em> </td> <td align="center"> <img src="assets/dig.png" width="250"><br> <em>Dig</em> </td> <td align="center"> <img src="assets/finish.png" width="250"><br> <em>Finish</em> </td> </tr> <tr> <td align="center"> <img src="assets/place.png" width="250"><br> <em>Place</em> </td> <td align="center"> <img src="assets/position.png" width="250"><br> <em>Position</em> </td> <td align="center"> <img src="assets/spread.png" width="250"><br> <em>Spread</em> </td> <td align="center"> <img src="assets/Work_From_Height.png" width="250"><br> <em>Work from Height</em> </td> <td align="center"> <img src="assets/others.png" width="250"><br> <em>Others</em> </td> </tr> </table>
+
+## Citation
+
+If you find ICON-Pose useful in your research, please cite our paper:
+
+Suen, C.W.K., Liu, Z., Huang, L., Duan, K., Shi, Y. and Zou, Z. (2026),
+"ICON-pose: an egocentric worker action recognition dataset for
+human–robot collaboration", *Artificial Intelligence for a Sustainable
+Built Environment*, Vol. 1 No. 1, pp. 1–27.
+https://doi.org/10.1108/AISBE-11-2025-0007
+
+### BibTeX
+
+```bibtex
+@article{suen2026iconpose,
+  title   = {{ICON-pose}: an egocentric worker action recognition
+             dataset for human--robot collaboration},
+  author  = {Suen, C. W. K. and Liu, Z. and Huang, L. and
+             Duan, K. and Shi, Y. and Zou, Z.},
+  journal = {Artificial Intelligence for a Sustainable Built Environment},
+  year    = {2026},
+  volume  = {1},
+  number  = {1},
+  pages   = {1--27},
+  doi     = {10.1108/AISBE-11-2025-0007},
+  url     = {https://doi.org/10.1108/AISBE-11-2025-0007}
+}
+```
